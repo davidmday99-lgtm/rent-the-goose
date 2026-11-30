@@ -1,0 +1,48 @@
+.journal-feature {
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.blog-cta.journal-feature {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.journal-article {
+  max-width: 48rem;
+  margin-inline: auto;
+  padding: clamp(2.5rem, 7vw, 6rem) clamp(1.25rem, 4vw, 2.75rem);
+}
+
+.journal-article header .eyebrow {
+  margin-top: 2rem;
+}
+
+.journal-article h1 {
+  margin: 0;
+  font: 600 clamp(2.8rem, 7vw, 5rem)/.94 var(--display);
+  letter-spacing: -.035em;
+}
+
+.journal-article h2 {
+  margin: 2rem 0 .5rem;
+  font: 600 clamp(1.75rem, 4vw, 2.5rem)/1.06 var(--display);
+}
+
+.journal-article p {
+  margin-block: .65rem 1rem;
+}
+
+.journal-article .journal-intro {
+  font-size: 1.2rem;
+}
+
+.journal-inquiry {
+  margin-top: 2.75rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.journal-inquiry h2 {
+  margin-top: 0;
+}
