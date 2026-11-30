@@ -1,48 +1,12 @@
-@media (max-width: 900px) {
-  .hero {
-    gap: clamp(1.75rem, 5vw, 3rem);
-    padding-block: clamp(2rem, 6vw, 3.5rem);
-  }
-
-  .hero-art {
-    width: min(88%, 620px);
-  }
-}
-
+/* Mobile hero: let the brand artwork introduce the page before the headline. */
 @media (max-width: 560px) {
   .hero {
-    padding-top: 1.5rem;
-  }
-
-  .hero .eyebrow {
-    margin-bottom: .75rem;
-  }
-
-  .hero h1 {
-    font-size: clamp(2.75rem, 10vw + .375rem, 3.5rem);
-    line-height: .94;
-  }
-
-  .hero-intro {
-    margin: 1rem 0 1.125rem;
-  }
-
-  .hero-actions {
-    gap: .25rem 1rem;
-  }
-
-  .hero-actions .text-link {
-    display: inline-flex;
-    align-items: center;
-    gap: .35rem;
-    min-height: 44px;
-  }
-
-  .hero-details {
-    margin: 1.5rem 0 0;
+    padding-top: 2rem;
   }
 
   .hero-art {
-    max-width: 360px;
+    order: -1;
+    width: min(88vw, 360px);
+    margin: 0 auto 1.25rem;
   }
 }
